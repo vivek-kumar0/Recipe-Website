@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Favorite Recipe</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🍽️ My Recipes</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="recipe.html">Recipes</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <button id="toggleMode">🌙</button>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to My Recipe <br> World</h1>
+      <p>🍳 Discover mouth-watering dishes and expert cooking tips that bring flavor and joy to your kitchen. From
+        street-style snacks to gourmet meals, explore recipes crafted with love and detail. Learn smarter ways to cook
+        with easy step-by-step guides, time-saving hacks, and secret ingredients. Unleash your inner chef and turn every
+        meal into a delightful experience worth sharing!</p>
+    </div>
+    <div class="hero-img">
+      <img src="fastfoodimg\food.png" alt="Delicious food">
+    </div>
+  </section>
+
+  <!-- Recipe Cards Section -->
+  <section class="cards-section">
+    <h2>🍛 Our Favorite Recipes</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="fastfoodimg/Cheese-Pasta.jpg" alt="Pasta">
+        <h3>Cheesy Pasta</h3>
+        <button onclick="window.location.href='recipe.html'">Show Recipe</button>
+      </div>
+
+      <div class="card">
+        <img src="fastfoodimg/vegginburgers.jpg" alt="Burger">
+        <h3>Veggie Burger</h3>
+        <button onclick="window.location.href='recipe.html'">Show Recipe</button>
+      </div>
+
+      <div class="card">
+        <img src="fastfoodimg/homemadepizza.jpeg" alt="Pizza">
+        <h3>Homemade Pizza</h3>
+        <button onclick="window.location.href='recipe.html'">Show Recipe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 My Favorite Recipe | Designed by Vivek Kumar 🍳</p>
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+
+</html>

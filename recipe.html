@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipes</title>
+  <link rel="stylesheet" href="recipe.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🍽️ My Recipes</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="recipe.html" class="active">Recipes</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <input type="text" id="searchInput" placeholder="Search recipes...">
+    <button id="toggleMode">🌙</button>
+  </nav>
+
+  <!-- Recipes Section -->
+  <section class="cards-section">
+    <h2>🍛 Explore Delicious Recipes</h2>
+    <div class="filter-controls">
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="veg">Vegetarian</option>
+        <option value="nonveg">Non-Vegetarian</option>
+        <option value="dessert">Dessert</option>
+      </select>
+    </div>
+
+    <div class="card-container" id="cardContainer">
+      <!-- Cards will be added dynamically via JS -->
+    </div>
+  </section>
+
+  <!-- Recipe Modal -->
+  <div id="recipeModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2 id="modalTitle">Recipe Name</h2>
+      <div class="modal-body">
+        <div class="modal-steps">
+          <h4>Steps:</h4>
+          <p id="modalSteps">Steps go here...</p>
+        </div>
+        <div class="modal-qty">
+          <h4>Quantity:</h4>
+          <p id="modalQuantity">Quantity info goes here...</p>
+        </div>
+        <div class="modal-ingredients">
+          <h4>Ingredients:</h4>
+          <p id="modalIngredients">Ingredients go here...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 My Favorite Recipe | Designed by Vivek Kumar 🍳</p>
+  </footer>
+
+  <script src="recipe.js"></script>
+</body>
+
+</html>

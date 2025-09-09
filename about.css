@@ -1,0 +1,153 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fffdf7;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(8px);
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff6600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: #ff6600;
+  color: #fffef4;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-links a.active {
+  color: #ff6347;
+  font-weight: bold;
+}
+
+#toggleMode {
+  margin-left: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* About Section */
+
+.cooking {
+  margin-top: 3rem;
+  margin-left: 5rem;
+}
+
+.about-section {
+  margin-top: 3rem;
+  padding: 3rem 2rem;
+  background-color: #fffaf3;
+  min-height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-container {
+  max-width: 800px;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  line-height: 1.6;
+}
+
+.about-container h1 {
+  color: #ff6600;
+  margin-bottom: 1rem;
+}
+
+.about-container p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #ff914d;
+  color: white;
+  margin-top: 7.4rem;
+  margin-bottom: 6px;
+}
+
+/* DARK MODE STYLING */
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark-mode .navbar {
+  background-color: rgba(18, 18, 18, 0.95);
+}
+
+body.dark-mode .navbar .logo {
+  color: #ffa94d;
+}
+
+body.dark-mode .nav-links li a {
+  color: #f1f1f1;
+}
+
+body.dark-mode .nav-links li a:hover {
+  background-color: #ffa94d;
+  color: #000;
+}
+
+body.dark-mode .about-section {
+  background-color: #1e1e1e;
+}
+
+body.dark-mode .about-container {
+  background-color: #262626;
+  color: #fff;
+}
+
+body.dark-mode .about-container h1 {
+  color: #ffa94d;
+}
+
+body.dark-mode .footer {
+  background-color: #333;
+  color: #ffa94d;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Card Example</title>
+  <link rel="stylesheet" href="card.css" />
+</head>
+
+<body>
+
+  <h2 style="text-align:center;">🍛 Featured Recipe Card</h2>
+
+  <!-- Recipe Card -->
+  <div class="new-recipe-card">
+    <div class="recipe-header">
+      <h3>Veg Pulao</h3>
+
+    </div>
+    <div class="recipe-content">
+      <div class="steps">
+        <h4>Steps:</h4>
+        <ul>
+          <li>Wash the rice thoroughly.</li>
+          <li>Sauté chopped vegetables in ghee.</li>
+          <li>Add whole spices and stir well.</li>
+          <li>Mix rice and cook until done.</li>
+        </ul>
+      </div>
+      <div class="quantities">
+        <h4>Quantities:</h4>
+        <ul>
+          <li>Rice: 1 cup</li>
+          <li>Veggies: 1/2 cup</li>
+          <li>Ghee: 1 tbsp</li>
+          <li>Spices: to taste</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="recipeModal">
+    <div class="modal-content">
+      <span class="close" onclick="closeRecipeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <h4>Steps:</h4>
+      <p id="modalSteps"></p>
+      <h4>Quantities:</h4>
+      <p id="modalQty"></p>
+    </div>
+  </div>
+
+  <script src="card.js"></script>
+</body>
+
+</html>
